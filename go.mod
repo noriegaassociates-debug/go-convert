@@ -1,10 +1,9 @@
 module github.com/drone/go-convert
 
-go 1.19
+go 1.25.0
 
 require (
 	dario.cat/mergo v1.0.0
-	github.com/alecthomas/participle/v2 v2.1.4
 	github.com/bmatcuk/doublestar v1.3.4
 	github.com/bradrydzewski/spec v1.0.2
 	github.com/buildkite/yaml v2.1.0+incompatible
@@ -15,7 +14,7 @@ require (
 	github.com/google/subcommands v1.2.0
 	github.com/gotidy/ptr v1.4.0
 	github.com/tidwall/gjson v1.17.1
-	golang.org/x/text v0.16.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
